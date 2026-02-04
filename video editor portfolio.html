@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional video editor specializing in reels, vlogs, cash cow videos, and cinematic edits. High-quality short-form and long-form content editing.">
+<meta name="keywords" content="video editor, reels editing, vlogs, cash cow videos, cinematic edits, YouTube shorts">
+<meta name="author" content="Barun Gajibilli">
+
+<title>Barun Gajibilli | Video Editor</title>
+
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins,sans-serif;
+}
+
+h1, h2, h3, h4{
+color:#F9FAFB;
+}
+
+p{
+color:#9CA3AF;
+line-height:1.6;
+}
+
+body{
+background:#0B0E14;
+color:#E5E7EB;
+animation:fadePage 0.8s ease;
+}
+
+@keyframes fadePage{
+from{opacity:0}
+to{opacity:1}
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:#0B0E14;
+border-bottom:1px solid #2A2F45;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav h2{
+color:#7C3AED;
+display:flex;
+align-items:center;
+}
+
+nav h2 img{
+width:40px;
+height:40px;
+border-radius:50%;
+margin-right:10px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:25px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+position:relative;
+padding-bottom:4px;
+}
+
+nav a:hover{
+color:#7C3AED;
+}
+
+nav a::after{
+content:'';
+position:absolute;
+left:0;
+bottom:0;
+width:0;
+height:2px;
+background:#7C3AED;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 60px;
+min-height:90vh;
+
+/* CLEAN BACKGROUND */
+background:
+linear-gradient(to right, rgba(0,0,0,0.8), rgba(0,0,0,0.4)),
+url('bannerBarun.png')
+center/cover no-repeat;
+
+position:relative;
+z-index:1;
+}
+
+
+
+.hero-text, .hero img{
+position:relative;
+z-index:2;
+}
+
+.hero-text{
+max-width:600px;
+opacity:0;
+transform:translateX(-40px);
+animation:heroSlide 1s ease forwards;
+}
+
+.hero h1{
+font-size:52px;
+line-height:1.2;
+text-shadow:0 0 20px rgba(124,58,237,0.4);
+}
+
+.hero span{
+color:#7C3AED;
+}
+
+.hero p{
+margin:20px 0;
+opacity:.8;
+}
+
+.btn{
+display:inline-block;
+padding:12px 28px;
+background:#7C3AED;
+color:white;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+position:relative;
+overflow:hidden;
+}
+
+.btn:hover{
+background:#A78BFA;
+transform:scale(1.05);
+}
+
+.btn::after{
+content:'';
+position:absolute;
+top:50%;
+left:50%;
+width:0;
+height:0;
+background:rgba(255,255,255,0.3);
+border-radius:50%;
+transform:translate(-50%,-50%);
+transition:0.5s;
+}
+
+.btn:hover::after{
+width:300px;
+height:300px;
+}
+
+.hero img{
+width:260px;
+max-height:260px;
+border-radius:50%;
+border:3px solid #7C3AED;
+object-fit:cover;
+opacity:0;
+transform:scale(0.8);
+animation:heroZoom 1s ease forwards;
+animation-delay:0.3s;
+}
+
+/* SECTION */
+
+section{
+padding:80px 60px;
+background:linear-gradient(180deg,#121826,#0B0E14);
+position:relative;
+z-index:2;
+}
+
+.title{
+text-align:center;
+font-size:36px;
+margin-bottom:40px;
+}
+
+/* ABOUT */
+
+.about{
+max-width:800px;
+margin:auto;
+text-align:center;
+opacity:.9;
+}
+
+.services{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-top:25px;
+flex-wrap:wrap;
+}
+
+.service{
+background:#1A2138;
+padding:10px 18px;
+border-radius:20px;
+font-size:14px;
+border:1px solid #7C3AED;
+color:#E5E7EB;
+}
+
+/* PORTFOLIO */
+
+.portfolio-container{
+position:relative;
+max-width:1200px;
+margin:0 auto;
+overflow:hidden;
+}
+
+.videos{
+display:flex;
+gap:25px;
+transition:transform 0.5s ease;
+}
+
+.video-card{
+position:relative;
+flex:0 0 280px;
+background:#1A2138;
+padding:15px;
+border-radius:10px;
+text-align:center;
+border:1px solid #2A2F45;
+box-shadow:0 4px 20px rgba(0,0,0,0.3);
+}
+
+.portfolio-nav{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:#7C3AED;
+color:white;
+border:none;
+width:50px;
+height:50px;
+border-radius:50%;
+cursor:pointer;
+font-size:20px;
+z-index:10;
+transition:background 0.3s ease;
+backdrop-filter: blur(6px);
+box-shadow: 0 0 15px rgba(124,58,237,0.5);
+}
+
+.portfolio-nav:hover{
+background:#A78BFA;
+}
+
+.portfolio-nav.prev{
+left:10px;
+}
+
+.portfolio-nav.next{
+right:10px;
+}
+
+.video-card{
+position:relative;
+background:#1A2138;
+padding:15px;
+border-radius:10px;
+text-align:center;
+border:1px solid #2A2F45;
+box-shadow:0 4px 20px rgba(0,0,0,0.3);
+}
+
+iframe{
+width:100%;
+height:350px;
+border-radius:10px;
+border:none;
+}
+
+.overlay{
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.6);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:24px;
+opacity:0;
+transition:0.3s;
+}
+
+.video-card:hover .overlay{
+opacity:1;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1A2138;
+border:1px solid #2A2F45;
+padding:25px;
+border-radius:12px;
+box-shadow:0 4px 20px rgba(0,0,0,0.3);
+}
+
+/* CONTACT */
+
+form{
+max-width:500px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border:none;
+border-radius:5px;
+background:#1A2138;
+border:1px solid #2A2F45;
+color:#E5E7EB;
+}
+
+.contact-links{
+text-align:center;
+margin-top:20px;
+}
+
+.contact-links a{
+display:inline-block;
+margin:10px;
+color:#7C3AED;
+text-decoration:none;
+}
+
+/* FOOTER */
+
+footer{
+background:#0B0E14;
+border-top:1px solid #2A2F45;
+padding:25px;
+text-align:center;
+opacity:.7;
+}
+
+/* HAMBURGER MENU */
+.hamburger{
+display:none;
+cursor:pointer;
+font-size:24px;
+color:white;
+}
+
+.hamburger.active .bar:nth-child(2){
+opacity:0;
+}
+
+.hamburger.active .bar:nth-child(1){
+transform:translateY(8px) rotate(45deg);
+}
+
+.hamburger.active .bar:nth-child(3){
+transform:translateY(-8px) rotate(-45deg);
+}
+
+.bar{
+display:block;
+width:25px;
+height:3px;
+margin:5px auto;
+transition:all 0.3s ease;
+background-color:white;
+}
+
+/* LIGHTBOX */
+.lightbox{
+display:none;
+position:fixed;
+z-index:2000;
+left:0;
+top:0;
+width:100%;
+height:100%;
+background-color:rgba(0,0,0,0.9);
+}
+
+.lightbox-content{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+max-width:90%;
+max-height:90%;
+}
+
+.lightbox iframe{
+width:100%;
+height:500px;
+border:none;
+}
+
+.close{
+position:absolute;
+top:15px;
+right:35px;
+color:#f1f1f1;
+font-size:40px;
+font-weight:bold;
+cursor:pointer;
+}
+
+/* SKILLS */
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.skill{
+text-align:center;
+}
+
+.skill-icon{
+font-size:48px;
+color:#7C3AED;
+margin-bottom:15px;
+}
+
+.progress-bar{
+width:100%;
+height:8px;
+background:#1f1f1f;
+border-radius:4px;
+overflow:hidden;
+margin-top:10px;
+}
+
+.progress{
+height:100%;
+background:#7C3AED;
+width:0;
+transition:width 2s ease;
+}
+
+/* TESTIMONIAL SLIDER */
+.slider-container{
+position:relative;
+overflow:hidden;
+}
+
+.slider{
+display:flex;
+transition:transform 0.5s ease;
+}
+
+.slider .card{
+min-width:100%;
+box-sizing:border-box;
+}
+
+.slider-btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:#7C3AED;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+font-size:18px;
+border-radius:50%;
+}
+
+.slider-btn.prev{
+left:10px;
+}
+
+.slider-btn.next{
+right:10px;
+}
+
+/* ANIMATIONS */
+.fade-in{
+opacity:1;   /* Always visible */
+transform:none;
+}
+
+.fade-in.visible{
+opacity:1;
+transform:translateY(0);
+}
+
+.video-card{
+transition:all 0.3s ease;
+}
+
+.card{
+transition:all 0.3s ease;
+}
+
+.video-card:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 10px 40px rgba(124,58,237,0.3);
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 30px rgba(124,58,237,0.25);
+}
+
+@keyframes heroSlide{
+to{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+@keyframes heroZoom{
+to{
+opacity:1;
+transform:scale(1);
+}
+}
+
+/* DARK MODE TOGGLE */
+.theme-toggle{
+position:fixed;
+top:20px;
+right:20px;
+background:#7C3AED;
+color:white;
+border:none;
+padding:10px;
+border-radius:50%;
+cursor:pointer;
+font-size:18px;
+z-index:1001;
+}
+
+/* WHATSAPP FLOATING BUTTON - FIXED */
+.whatsapp-float{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+
+width:60px;
+height:60px;
+border-radius:50%;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+cursor:pointer;
+font-size:28px;
+
+z-index:1001;
+box-shadow:0 4px 20px rgba(37,211,102,0.4);
+transition:transform 0.3s ease;
+}
+
+.whatsapp-float:hover{
+transform:scale(1.1);
+}
+
+/* LIGHT MODE */
+body.light-mode{
+background:#f5f5f5;
+color:#333;
+}
+
+body.light-mode nav{
+background:#fff;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+body.light-mode nav h2{
+color:#7C3AED;
+}
+
+body.light-mode nav a{
+color:#333;
+}
+
+body.light-mode nav a:hover{
+color:#7C3AED;
+}
+
+
+
+body.light-mode .video-card,
+body.light-mode .card,
+body.light-mode input,
+body.light-mode textarea{
+background:#fff;
+border-color:#ddd;
+}
+
+body.light-mode footer{
+background:#fff;
+color:#333;
+}
+
+a{
+transition:color 0.3s ease;
+}
+
+/* SOCIAL LINKS */
+.social-links{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-bottom:15px;
+}
+
+.social-links a{
+color:#7C3AED;
+font-size:24px;
+transition:transform 0.3s ease;
+}
+
+/* MOBILE */
+
+@media(max-width:800px){
+
+nav{
+flex-direction:column;
+gap:15px;
+}
+
+.hamburger{
+display:block;
+}
+
+nav ul{
+position:fixed;
+left:-100%;
+top:70px;
+flex-direction:column;
+background:#0B0E14;
+width:100%;
+text-align:center;
+transition:0.3s;
+padding:20px 0;
+}
+
+nav ul.active{
+left:0;
+}
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+gap:40px;
+}
+
+.hero h1{
+font-size:38px;
+}
+
+section{
+padding:60px 25px;
+}
+
+.slider-btn{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- THEME TOGGLE - COMMENTED OUT FOR NOW -->
+<!-- <button class="theme-toggle" id="theme-toggle"><i class="fas fa-moon"></i></button> -->
+
+<!-- NAVBAR -->
+
+<nav>
+
+<h2>
+  <img src="logobarun.jpeg" alt="Barun Logo">
+  Barun.
+</h2>
+
+<ul id="nav-menu">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<div class="hamburger" id="hamburger">
+<div class="bar"></div>
+<div class="bar"></div>
+<div class="bar"></div>
+</div>
+
+</nav>
+
+<!-- HERO -->
+
+<div class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>Professional <br><span>Video Editor</span></h1>
+
+<p>
+Helping creators grow with viral videos, cinematic edits & high-retention content.
+</p>
+
+<a href="#contact" class="btn">Let’s Talk</a>
+
+</div>
+
+<img src="profilebarun.jpeg" alt="Barun Gajibilli - Video Editor">
+
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<p>
+Hi, I'm Barun Gajibilli — a passionate professional video editor
+specializing in high-quality short-form and long-form content.
+I help creators and brands grow with visually engaging videos.
+</p>
+
+<div class="services">
+
+<div class="service">Reels Editing</div>
+<div class="service">Cash Cow Videos</div>
+<div class="service">Cinematic Edits</div>
+<div class="service">Vlogs</div>
+<div class="service">YouTube Shorts</div>
+
+</div>
+
+<div class="skills">
+
+<div class="skill">
+<i class="fas fa-video skill-icon"></i>
+<h4>Adobe Premiere Pro</h4>
+<div class="progress-bar">
+<div class="progress" style="width:95%"></div>
+</div>
+</div>
+
+<div class="skill">
+<i class="fas fa-magic skill-icon"></i>
+<h4>After Effects</h4>
+<div class="progress-bar">
+<div class="progress" style="width:90%"></div>
+</div>
+</div>
+
+<div class="skill">
+<i class="fas fa-film skill-icon"></i>
+<h4>DaVinci Resolve</h4>
+<div class="progress-bar">
+<div class="progress" style="width:85%"></div>
+</div>
+</div>
+
+<div class="skill">
+<i class="fas fa-palette skill-icon"></i>
+<h4>Color Grading</h4>
+<div class="progress-bar">
+<div class="progress" style="width:92%"></div>
+</div>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PORTFOLIO -->
+
+<section id="portfolio" class="fade-in">
+
+<h2 class="title">My Best Edits</h2>
+
+<div class="portfolio-container">
+
+  <button class="portfolio-nav prev">
+    <i class="fas fa-chevron-left"></i>
+  </button>
+
+  <div class="videos">
+
+    <!-- VIRAL REELS / SHORTS -->
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/dPePW5pown8?si=TV-S6k0SR92pLUoI" allowfullscreen></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>🔥 Viral Shorts Edit</h3>
+      <p>Fast cuts, subtitles, beat sync</p>
+    </div>
+
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.instagram.com/reel/DTR7DEaCXe3/embed"></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>📱 Instagram Reels Edit</h3>
+      <p>Engaging hooks, emojis, zooms</p>
+    </div>
+
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/pSOn6Q3OIHs" allowfullscreen></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>💼 Cash Cow Documentary</h3>
+      <p>AI voice + stock footage automation</p>
+    </div>
+
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/PcerMSMMR98?si=NncZedPXyj6HaFPs" allowfullscreen></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>🎬 YouTube Vlog Edit</h3>
+      <p>Travel vlog with smooth transitions</p>
+    </div>
+
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/31Se7R-hYrg?si=S8x52TN5DJCb4Add" allowfullscreen></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>🎥 Cinematic Color Grading</h3>
+      <p>LUT grading, film look, slow motion</p>
+    </div>
+
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/GGf1JjSAKP4?si=iVSlDfOOT9TbdDYq" allowfullscreen></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>📢 Brand Promo Edit</h3>
+      <p>Product advertisement</p>
+    </div>
+
+    <div class="video-card">
+      <iframe loading="lazy" src="https://www.youtube.com/embed/5FnB0KO5wNo?si=R2OcwJQ3YVZEUcnk" allowfullscreen></iframe>
+      <div class="overlay">▶ Watch</div>
+      <h3>⚡ Raw vs Final Edit</h3>
+      <p>Before / After showcase</p>
+    </div>
+
+  </div>
+
+  <button class="portfolio-nav next">
+    <i class="fas fa-chevron-right"></i>
+  </button>
+
+</div>
+
+</section>
+
+<!-- TESTIMONIALS -->
+
+<section class="fade-in">
+
+<h2 class="title">Testimonials</h2>
+
+<div class="testimonials">
+
+<div class="card">
+
+<h3>Rahul Sharma</h3>
+<p>YouTube Creator (120K Subs)</p>
+<p>
+Very professional and creative editor.
+Highly recommended.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Peter</h3>
+<p>Content Creator</p>
+<p>
+Fast delivery and excellent quality work.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Jane</h3>
+<p>Brand Manager</p>
+<p>
+Amazing editing skills. Will work again.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WHY HIRE ME -->
+
+<section class="fade-in">
+
+<h2 class="title">Why Hire Me?</h2>
+
+<div class="testimonials">
+
+<div class="card">
+<h3>⚡ Fast Delivery</h3>
+<p>24–48 hour turnaround on most projects.</p>
+</div>
+
+<div class="card">
+<h3>🎯 High Retention</h3>
+<p>Edits optimized for audience watch time.</p>
+</div>
+
+<div class="card">
+<h3>💬 Clear Communication</h3>
+<p>Regular updates & unlimited revisions.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<form id="contact-form">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<textarea name="message" rows="5" placeholder="Your Message"></textarea>
+
+<button class="btn" type="submit">Send Message</button>
+
+</form>
+
+<div class="contact-links">
+
+<p>📧 rahuln82728@gmail.com</p>
+
+<p>📱 <a href="https://wa.me/918280707237" target="_blank">WhatsApp Me</a></p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="social-links">
+<a href="https://instagram.com/barun_gajibilli" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://youtube.com/@barungajibilli" target="_blank"><i class="fab fa-youtube"></i></a>
+<a href="https://linkedin.com/in/barun-gajibilli" target="_blank"><i class="fab fa-linkedin"></i></a>
+<a href="https://twitter.com/barun_gajibilli" target="_blank"><i class="fab fa-twitter"></i></a>
+</div>
+
+<p>© 2026 Barun Gajibilli | Video Editor</p>
+
+<p style="margin-top:8px; font-size:14px;">
+  Designed & Developed by
+  <a href="#" style="color:#7C3AED; text-decoration:none;">
+    Alok Kumar Mohapatra
+  </a>
+</p>
+
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+<a href="https://wa.me/918280707237" target="_blank" class="whatsapp-float">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+<div class="lightbox-content">
+<span class="close">&times;</span>
+<iframe id="lightbox-video" src="" allowfullscreen></iframe>
+</div>
+</div>
+
+<script>
+// HAMBURGER MENU
+const hamburger = document.getElementById("hamburger");
+const navMenu = document.getElementById("nav-menu");
+
+hamburger.addEventListener("click", () => {
+  hamburger.classList.toggle("active");
+  navMenu.classList.toggle("active");
+});
+
+// THEME TOGGLE
+const toggleBtn = document.getElementById("theme-toggle");
+
+if (toggleBtn) {
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("light-mode");
+    const icon = toggleBtn.querySelector("i");
+    if (document.body.classList.contains("light-mode")) {
+      icon.className = "fas fa-sun";
+    } else {
+      icon.className = "fas fa-moon";
+    }
+  });
+}
+
+// FADE IN ON SCROLL
+const faders = document.querySelectorAll(".fade-in");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("visible");
+    }
+  });
+});
+
+faders.forEach(fade => observer.observe(fade));
+
+// PROGRESS BAR ANIMATION
+const progressBars = document.querySelectorAll(".progress");
+
+const progressObserver = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      const progress = entry.target;
+      const width = progress.style.width;
+      progress.style.width = "0";
+      setTimeout(() => {
+        progress.style.width = width;
+      }, 500);
+    }
+  });
+});
+
+progressBars.forEach(bar => progressObserver.observe(bar));
+
+// LIGHTBOX FUNCTIONALITY
+const videoCards = document.querySelectorAll('.video-card iframe');
+
+videoCards.forEach(card => {
+  card.addEventListener('click', () => {
+    const lightbox = document.getElementById('lightbox');
+    const lightboxVideo = document.getElementById('lightbox-video');
+    lightboxVideo.src = card.src;
+    lightbox.style.display = 'block';
+    document.body.style.overflow = 'hidden';
+  });
+});
+
+const closeBtn = document.querySelector('.close');
+closeBtn.addEventListener('click', () => {
+  const lightbox = document.getElementById('lightbox');
+  const lightboxVideo = document.getElementById('lightbox-video');
+  lightbox.style.display = 'none';
+  lightboxVideo.src = '';
+  document.body.style.overflow = 'auto';
+});
+
+window.addEventListener('click', (e) => {
+  const lightbox = document.getElementById('lightbox');
+  if (e.target === lightbox) {
+    lightbox.style.display = 'none';
+    const lightboxVideo = document.getElementById('lightbox-video');
+    lightboxVideo.src = '';
+    document.body.style.overflow = 'auto';
+  }
+});
+
+// CONTACT FORM (EmailJS)
+emailjs.init("F651Qcy3zmrbPr6nt");
+
+document.getElementById("contact-form").addEventListener("submit", function(e){
+  e.preventDefault();
+
+  emailjs.sendForm(
+    "service_exwojbb",
+    "template_h1gauzg",
+    this,
+    "F651Qcy3zmrbPr6nt"
+  ).then(() => {
+    alert("Message sent successfully!");
+    document.getElementById("contact-form").reset();
+  }, (error) => {
+    console.error("EmailJS error:", error);
+    alert("Failed: " + error.text);
+  });
+});
+
+// SMOOTH SCROLLING
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    const target = document.querySelector(this.getAttribute('href'));
+    if (target) {
+      target.scrollIntoView({
+        behavior: 'smooth'
+      });
+    }
+  });
+});
+
+// MOBILE MENU CLOSE ON LINK CLICK
+document.querySelectorAll('#nav-menu a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove("active");
+    navMenu.classList.remove("active");
+  });
+});
+
+// PORTFOLIO SLIDER
+const slider = document.querySelector(".videos");
+const prevBtn = document.querySelector(".portfolio-nav.prev");
+const nextBtn = document.querySelector(".portfolio-nav.next");
+
+let scrollPosition = 0;
+
+// Card width + gap (280px + 25px gap)
+const cardWidth = 305;
+
+// Number of visible cards (depends on screen)
+function getVisibleCards() {
+  if (window.innerWidth < 600) return 1;
+  if (window.innerWidth < 900) return 2;
+  return 3;
+}
+
+function updateSlider() {
+  slider.style.transform = `translateX(-${scrollPosition}px)`;
+}
+
+// NEXT
+nextBtn.addEventListener("click", () => {
+
+  const maxScroll =
+    slider.scrollWidth -
+    document.querySelector(".portfolio-container").offsetWidth;
+
+  scrollPosition += cardWidth * getVisibleCards();
+
+  if (scrollPosition > maxScroll) {
+    scrollPosition = maxScroll;
+  }
+
+  updateSlider();
+});
+
+// PREV
+prevBtn.addEventListener("click", () => {
+
+  scrollPosition -= cardWidth * getVisibleCards();
+
+  if (scrollPosition < 0) {
+    scrollPosition = 0;
+  }
+
+  updateSlider();
+});
+
+// RESET ON RESIZE
+window.addEventListener("resize", () => {
+  scrollPosition = 0;
+  updateSlider();
+});
+</script>
+
+</body>
+</html>
